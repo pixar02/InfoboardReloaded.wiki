@@ -5,8 +5,8 @@ Simly copy one of the files below in the `messages.yml` and reload the file or s
 Edit the file to your liking. Placeholders in this file don't work!
 
 ## Translations
- * [en_US - English]()
- * nl_BE - Dutch
+ * [en_US - English](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/.locals/en_US.yml)
+ * [nl_BE - Dutch](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/.locals/nl_BE.yml)
 
 ## Contributing Translations
 I (and everyone else) would be grateful if those who do make translations submit the changes back to the project so others can benefit.
