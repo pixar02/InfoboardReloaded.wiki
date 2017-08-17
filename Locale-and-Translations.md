@@ -1,7 +1,9 @@
 All messages (if there are any) in InfoBoardReloaded can be modified or changed.
 
 Simly copy one of the files below in the `messages.yml` and reload the file or server and done!
+
 Edit the file to your liking.
+
 ## Translations
  * en_US - English
  * nl_BE - Dutch
