@@ -9,7 +9,7 @@ Make sure all the dependencies are installed:
 * Any Economy plugin (EssentialsX, CraftConomy, iConomy, ...)
 
 ### My placeholder isn't being replaced...
-Make sure it is a valid placeholder, check PlaceHolderAPI's list for all valid placehodlers.
+Make sure it is a valid placeholder, check PlaceHolderAPI's list for all valid placehodlers:
 * page 1: https://www.spigotmc.org/wiki/placeholderapi-placeholders/
 * page 2: https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-1/
 * page 3: https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-2/
