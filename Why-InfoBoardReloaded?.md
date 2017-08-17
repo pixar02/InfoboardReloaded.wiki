@@ -1,5 +1,5 @@
 ## Quick info
-InfoBoard Reloaded is a continuation of the plugin InfoBoard reborn. (http://dev.bukkit.org/bukkit-plugins/ib-reborn/) which is a continuation of the plugin InfoBoard. (http://dev.bukkit.org/bukkit-plugins/info-board)
+InfoBoard Reloaded is a continuation of the plugin InfoBoard reborn ([link](http://dev.bukkit.org/bukkit-plugins/ib-reborn/)). Which is a continuation of the plugin InfoBoard ([link](http://dev.bukkit.org/bukkit-plugins/info-board)).
 
 So, what does it do? InfoBoardReloaded retains all of the features as before while enhancing them; you can customize dynamic scoreboards to display various information, including hundreds of variables from other plugins!
 
