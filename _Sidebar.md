@@ -8,4 +8,5 @@
 * [Configurations](https://github.com/pixar02/InfoboardReloaded/wiki/Configurations)
 * [FAQ](https://github.com/pixar02/InfoboardReloaded/wiki/FAQ)
 ### Others
+* [Locale and Translations](https://github.com/pixar02/InfoboardReloaded/wiki/Locale-and-Translations)
 * [PlaceholderAPI](https://github.com/pixar02/InfoboardReloaded/wiki/PlaceholderAPI)
