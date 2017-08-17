@@ -3,9 +3,9 @@
 * [Why InfoBoardReloaded](https://github.com/pixar02/InfoboardReloaded/wiki/Why-InfoBoardReloaded%3F)
 ### Setup
 * [Installation](https://github.com/pixar02/InfoboardReloaded/wiki/Installation)
-* [Basics]()
-* [Command Usage]()
-* [Configurations]()
+* [Basics](https://github.com/pixar02/InfoboardReloaded/wiki/Basics)
+* [Command Usage](https://github.com/pixar02/InfoboardReloaded/wiki/Comman-Usage)
+* [Configurations](https://github.com/pixar02/InfoboardReloaded/wiki/Configurations)
 * [FAQ](https://github.com/pixar02/InfoboardReloaded/wiki/FAQ)
 ### Others
-* PlaceholderAPI
+* [PlaceholderAPI](https://github.com/pixar02/InfoboardReloaded/wiki/PlaceholderAPI)
