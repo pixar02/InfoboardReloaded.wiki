@@ -1,0 +1,1 @@
+All info over PlaceholderAPI will be shown here
