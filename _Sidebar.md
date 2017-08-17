@@ -7,3 +7,5 @@
 * [Command Usage]()
 * [Configurations]()
 * [FAQ](https://github.com/pixar02/InfoboardReloaded/wiki/FAQ)
+### Others
+* PlaceholderAPI
