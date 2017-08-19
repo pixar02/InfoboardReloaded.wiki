@@ -1,1 +1,24 @@
-All info over PlaceholderAPI will be shown here
+InfoBoardReloaded hooks in to PlaceHolderAPI to get all there placeholders... there are a lot of them.
+
+## Valid Placeholders
+I'm not going to give you a list of them because there are a lot so instead here are the links to them.
+[link](https://www.spigotmc.org/wiki/placeholderapi-placeholders/), [link](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-1/), [link](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-2/)
+
+## Not Supported?
+Lucky you; send me a message, post an issue or post something on spigot. I will make your expansion for your given plugin... On the condition that:
+1. It doesn't **already exist**
+2. You don't ask me to **add a placeholder** to an expansion that **isn't mine**.
+3. The plugin has **straight code** (Doesn't have to be an API just simple to get.)
+4. **I won't buy premium plugins to create placeholders...**
+
+## My Expansion
+Here I will give a list of plugin expansions I created already for you guys!
+* [GriefPrevention](https://www.spigotmc.org/resources/griefprevention-expansion.44640/)
+
+## Installing custom expansion?
+It is very simple, just follow these steps.
+1. Download PlaceholderAPI and pluging required by the expansion and put them in your plugins folder
+2. Start server
+3. Put this expansion in plugins/PlaceholderAPI/expansions
+4. Do /papi reload in console
+5. Use one of the given placeholders form the expansion in a plugin that hooks in PlaceHolderAPI
