@@ -2,7 +2,8 @@ InfoBoardReloaded hooks in to PlaceHolderAPI to get all there placeholders... th
 
 ## Valid Placeholders
 I'm not going to give you a list of them because there are a lot so instead here are the links to them.
-[link](https://www.spigotmc.org/wiki/placeholderapi-placeholders/), [link](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-1/), [link](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-2/)
+Link 2 and 3 are plugin based the first one it random stuff.
+[link-1](https://www.spigotmc.org/wiki/placeholderapi-placeholders/), [link-2](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-1/), [link-3](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-2/)
 
 ## Not Supported?
 Lucky you; send me a message, post an issue or post something on spigot. I will make your expansion for your given plugin... On the condition that:
