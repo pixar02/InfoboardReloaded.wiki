@@ -6,6 +6,7 @@
 * [Installation](https://github.com/pixar02/InfoboardReloaded/wiki/Installation)
 * [Basics](https://github.com/pixar02/InfoboardReloaded/wiki/Basics)
 * [Command Usage](https://github.com/pixar02/InfoboardReloaded/wiki/Command-Usage)
+* [Permissions](https://github.com/pixar02/InfoboardReloaded/wiki/Permission)
 * [Configurations](https://github.com/pixar02/InfoboardReloaded/wiki/Configurations)
 * [FAQ](https://github.com/pixar02/InfoboardReloaded/wiki/FAQ)
 ### Others
