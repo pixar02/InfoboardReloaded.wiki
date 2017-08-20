@@ -1,7 +1,7 @@
 ![icon](http://i.imgur.com/mG0b6e9.png)
 ## InfoBoardReloaded
 * [Home](https://github.com/pixar02/InfoboardReloaded/wiki)
-* [Why InfoBoardReloaded](https://github.com/pixar02/InfoboardReloaded/wiki/Why-InfoBoardReloaded%3F)
+* [Why InfoBoardReloaded?](https://github.com/pixar02/InfoboardReloaded/wiki/Why-InfoBoardReloaded%3F)
 ### Setup
 * [Installation](https://github.com/pixar02/InfoboardReloaded/wiki/Installation)
 * [Basics](https://github.com/pixar02/InfoboardReloaded/wiki/Basics)
