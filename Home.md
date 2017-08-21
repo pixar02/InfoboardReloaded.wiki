@@ -9,6 +9,6 @@ The basics can be found in the [basics](https://github.com/pixar02/InfoboardRelo
 
 ### Still have questions?
 If you have any further questions that haven't been answered within this wiki, you can contact me in a number of ways.
-* I'm pixar02 on SpigotMC forums
-* I'm pixar007 on Bukkit.org forums
+* I'm pixar02 on [SpigotMC](https://www.spigotmc.org/members/pixar02.143087/) forums
+* I'm pixar007 on [Bukkit.org](https://dev.bukkit.org/members/pixar007) forums
 * Submit an issue [here on GitHub](https://github.com/pixar02/InfoboardReloaded/issues) (probably best if you're reporting a bug)
