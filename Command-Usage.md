@@ -10,7 +10,7 @@
 * [/ibr `hide`](https://github.com/pixar02/InfoboardReloaded/wiki/Command-Usage#ibr-hide)
 * [/ibr `reload `[file]](https://github.com/pixar02/InfoboardReloaded/wiki/Command-Usage#ibr-reload-file)
 * [/ibr `create `<page> <showtime>](https://github.com/pixar02/InfoboardReloaded/wiki/Command-Usage#ibr-create-page-showtime)
-* [/ibr `add `<line/title> <page> [world] [rank] <line>](https://github.com/pixar02/InfoboardReloaded/wiki/Command-Usage#ibr-add-linetitle-page-world-rank-line)
+* [/ibr `add `<line/title> <page> <world> <rank> <line>](https://github.com/pixar02/InfoboardReloaded/wiki/Command-Usage#ibr-add-linetitle-page-world-rank-line)
 
 ## Command Details
 ### `/ibr`
