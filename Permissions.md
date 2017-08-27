@@ -3,12 +3,12 @@
 * `Default` : Can be true, false or OP. If true, you have the permission node by standard. False, you don't have it by standard. OP, OP's have it by standard.
 * `Children` : What permission nodes are under the permission node.
 ### General
-* [ibr.`*`](https://github.com/pixar02/InfoboardReloaded/wiki/Permission#ibr)
-* [ibr.`toggle`](https://github.com/pixar02/InfoboardReloaded/wiki/Permission#ibrtoggle)
-* [ibr.`view`](https://github.com/pixar02/InfoboardReloaded/wiki/Permission#ibrview)
-* [ibr.`create`](https://github.com/pixar02/InfoboardReloaded/wiki/Permission#ibrcreate)
-* [ibr.`set`](https://github.com/pixar02/InfoboardReloaded/wiki/Permission#ibrset)
-* [ibr.`reload`](https://github.com/pixar02/InfoboardReloaded/wiki/Permission#ibrreload)
+* [ibr.`*`](https://github.com/pixar02/InfoboardReloaded/wiki/Permissions#ibr)
+* [ibr.`toggle`](https://github.com/pixar02/InfoboardReloaded/wiki/Permissions#ibrtoggle)
+* [ibr.`view`](https://github.com/pixar02/InfoboardReloaded/wiki/Permissions#ibrview)
+* [ibr.`create`](https://github.com/pixar02/InfoboardReloaded/wiki/Permissions#ibrcreate)
+* [ibr.`set`](https://github.com/pixar02/InfoboardReloaded/wiki/Permissions#ibrset)
+* [ibr.`reload`](https://github.com/pixar02/InfoboardReloaded/wiki/Permissions#ibrreload)
 
 ## Permission Details
 ### `ibr.*`
