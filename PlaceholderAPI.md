@@ -14,8 +14,8 @@ Lucky you; send me a message, post an issue or post something on spigot. I will 
 
 ## My Expansion
 Here I will give a list of plugin expansions I created already for you guys!
-* [GriefPrevention](https://www.spigotmc.org/resources/griefprevention-expansion.44640/)
-* [PowerRanks](https://www.spigotmc.org/resources/powerranks-expansion.46371/)
+* [GriefPrevention-Expansion](https://www.spigotmc.org/resources/griefprevention-expansion.44640/)
+* [PowerRanks-Expansion](https://www.spigotmc.org/resources/powerranks-expansion.46371/)
 
 ## Installing custom expansion?
 It is very simple, just follow these steps.
