@@ -18,10 +18,13 @@ Make sure it is a valid placeholder, check PlaceHolderAPI's list for all valid p
 or Error by MVdWPlaceholderAPI: Unable to replace placeholders.
 
 Why is this? Most likely because you don't have one of MVdW's plugins... Don't ask me why you need them, it's just because it is a requirement for his placeholderAPI. More info on the PlaceHolderAPI plugin list.
+
 Or for short:
 MVdW placeholders
 (Requires MVdWPlaceholderAPI and one of Maxims placeholder plugins)
+
 `%mvdw_<placeholder without brackets>%`
+
 A list of his placeholders can be found here: https://www.spigotmc.org/wiki/mvdw-placeholders/
 
 ###
