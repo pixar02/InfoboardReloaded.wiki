@@ -16,6 +16,7 @@ Make sure it is a valid placeholder, check PlaceHolderAPI's list for all valid p
 
 ### Why are my MVdW placeholders not being replaced?
 or Error by MVdWPlaceholderAPI: Unable to replace placeholders.
+
 Why is this? Most likely because you don't have one of MVdW's plugins... Don't ask me why you need them, it's just because it is a requirement for his placeholderAPI. More info on the PlaceHolderAPI plugin list.
 Or for short:
 MVdW placeholders
