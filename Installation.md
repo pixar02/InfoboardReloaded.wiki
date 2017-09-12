@@ -1,6 +1,6 @@
 ## Initial Setup
 1. Download the InfoBoardReloaded-X.X.X file that works for your version.
-You can find it here bit.ly/InfoBoardReloaded.
+You can find it here: https://www.spigotmc.org/resources/infoboardreloaded.44270/ .
 2. Navigate to your plugins directory. This is usually either /server/plugins/ . Then place the InfoBoardReloaded jar in this directory.
 3. Download all Dependencies:
    * Vault
