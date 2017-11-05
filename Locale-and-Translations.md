@@ -5,6 +5,7 @@ Simly copy one of the files below in the `messages.yml` and reload the file or s
 Edit the file to your liking. Placeholders in this file don't work!
 
 ## Translations
+ * [hu_HU - Hungarian](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/.locals/hu_HU.yml)
  * [en_US - English](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/.locals/en_US.yml)
  * [nl_BE - Dutch](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/.locals/nl_BE.yml)
  * [keys](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/.locals/keys.yml)
