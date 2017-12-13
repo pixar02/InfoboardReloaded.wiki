@@ -20,7 +20,7 @@ Here I will give a list of plugin expansions I created already for you guys!
 
 ## Installing custom expansion?
 It is very simple, just follow these steps.
-1. Download PlaceholderAPI and pluging required by the expansion and put them in your plugins folder
+1. Download PlaceholderAPI and plugin required by the expansion and put them in your plugins folder
 2. Start server
 3. Put this expansion in plugins/PlaceholderAPI/expansions
 4. Do /papi reload in console
