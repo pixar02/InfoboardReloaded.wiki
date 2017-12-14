@@ -18,6 +18,11 @@ Here I will give a list of plugin expansions I created already for you guys!
 * [PowerRanks-Expansion](https://www.spigotmc.org/resources/powerranks-expansion.46371/)
 * [McCombatLevel-Expansion](https://www.spigotmc.org/resources/mccombatlevel-expansion.47040/)
 
+## Requested Expansions
+Here is a list of all the expansions I have been asked to do (so far).
+* [SkyWars](https://dev.bukkit.org/projects/skywars)
+* More soon
+
 ## Installing custom expansion?
 It is very simple, just follow these steps.
 1. Download PlaceholderAPI and plugin required by the expansion and put them in your plugins folder
