@@ -18,8 +18,8 @@ If you want a fancy scoreboard, you can Enable Scrolling text and changeable tex
 ### Scrolling text
 if you want scrolling text in your scoreboard, follow these steps:
 1. Enable it in the config.yml .
-2. The line that you want to have scrolling on add <scroll> in it.
-   Ex: 'Hello World!' => '<scroll> Hello World!'
+2. The line that you want to have scrolling on add `<scroll>` in it.
+   Ex: `'Hello World!'` => `'<scroll> Hello World!'`
 3. Reload the PLUGIN, if you reload the server you may lose the changes you made in the config.
 
 ### Changeable text
